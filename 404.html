@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Redirecting…</title>
+<script>
+// GitHub Pages project paths are case-sensitive: only /InternshipWatch/ is the
+// real site. Send /internshipwatch/..., /INTERNSHIPWATCH/... etc. there, keeping
+// the rest of the address (lowercased, since every file on that site is).
+(function () {
+  var m = location.pathname.match(/^\/internshipwatch(\/.*)?$/i);
+  if (!m) return;
+  var rest = (m[1] || "/").toLowerCase();
+  location.replace("/InternshipWatch" + rest + location.search + location.hash);
+})();
+</script>
+<style>body{font-family:system-ui,sans-serif;max-width:36rem;margin:4rem auto;padding:0 1rem;line-height:1.5}</style>
+</head>
+<body>
+<h1>Page not found</h1>
+<p>Looking for InternshipWatch? It's at
+<a href="/InternshipWatch/">kilas-aniso.github.io/InternshipWatch/</a>.</p>
+</body>
+</html>
